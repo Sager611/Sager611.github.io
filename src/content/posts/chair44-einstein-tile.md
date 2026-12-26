@@ -12,9 +12,9 @@ Recently, a 3D *einstein* tile has been making the rounds on the internet. It's 
 
 The 3D one is a 2×2×2 cube with one corner missing (hence the name) plus 192 tiny pyramid bumps and dents. The bumps are exactly the reason why it is aperiodic, since neighbors have to fit a bump into a dent in a very specific way.
 
-So I rebuilt the geometry from the [paper's data](https://github.com/ioannist/six-birds-tiles) and made a small [3D explorer](https://sager611.github.io/einstein-tile-3d-viz/) with Three.js using GPT-6 Astra and Opus 5.5.
+So I rebuilt the geometry from the [paper's data](https://github.com/ioannist/six-birds-tiles) and made a small [3D explorer](https://asager.dev/einstein-tile-3d-viz/) with Three.js using GPT-6 Astra and Opus 5.5.
 
-<figure><iframe src="https://sager611.github.io/einstein-tile-3d-viz/" title="Chair44 3D explorer" loading="lazy" style="display:block;width:100%;height:600px;border:0"></iframe></figure>
+<figure><iframe src="https://asager.dev/einstein-tile-3d-viz/" title="Chair44 3D explorer" loading="lazy" style="display:block;width:100%;height:600px;border:0"></iframe></figure>
 
 Then I got curious whether you could change the shape and keep it working, so I got Opus 5.5 to investigate. In a couple of prompts, it discovered that if you bend space with a tiny smooth wave following the same Chair44 symmetries, you can have infinite families of new tiles. Here are 3 example families:
 

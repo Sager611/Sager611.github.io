@@ -12,7 +12,7 @@ const formatLink = (entry: Entry, url: string) => {
 
 export async function GET(context: APIContext): Promise<Response> {
   try {
-    const site = context.site ?? new URL("https://sager611.github.io");
+    const site = context.site ?? new URL("https://asager.dev");
     const [pages, posts, projects] = await Promise.all([
       getCollection("pages", ({ data }) => !data.draft),
       getCollection("posts", ({ data }) => !data.draft),

@@ -10,7 +10,7 @@ export async function GET(context: APIContext) {
   return rss({
     title: "Adrian Sager — Writing",
     description: "Notes from Adrian Sager on applied AI, software, systems, and the things worth learning.",
-    site: context.site ?? "https://sager611.github.io",
+    site: context.site ?? "https://asager.dev",
     items: posts.map((post) => ({
       title: post.data.title,
       description: post.data.description || "A note from Adrian Sager.",

@@ -6,7 +6,7 @@ import remarkFoldableCallouts from './src/plugins/remark-foldable-callouts.mjs';
 export default defineConfig({
   output: 'static',
   devToolbar: { enabled: false },
-  site: 'https://sager611.github.io',
+  site: 'https://asager.dev',
   trailingSlash: 'always',
   markdown: {
     shikiConfig: {
